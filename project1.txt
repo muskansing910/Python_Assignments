@@ -1,0 +1,143 @@
+'''mood based music recommendation system 
+
+Here’s the full breakdown of those 4 projects using only match-case, loops, if-else, and operators. You can code each in under 60 lines.
+
+---
+
+1. Happy & Upbeat (Party/Dance)Badtameez Dil – Benny DayalKala Chashma – Badshah, Amar Arshi & Neha KakkarKar Gayi Chull – Badshah & FazilpuriaGalla Goodiyan – Yashita Sharma, Manish Tipu & Shankar MahadevanMauja Hi Mauja – Mika Singh
+
+2. Sad & Emotional (Heartbreak/Soulful)Agar Tum Saath Ho – Alka Yagnik & Arijit SinghChanna Mereya – Arijit SinghTujhe Bhula Diya – Mohit Chauhan & Shekhar RavjianiKabira – Tochi Raina & Rekha BhardwajBekhayali – Sachet Tandon
+
+3. Chill & Relaxed (Vibey/Travel)Shaam – Amit TrivediKhaabon Ke Parindey – Mohit ChauhanIlahi – Arijit SinghDer Lagi Lekin – Shankar MahadevanKho Gaye Hum Kahan – Jasleen Royal & Prateek Kuhad
+
+4. Romantic (Love)Kesariya – Arijit SinghRaataan Lambiyan – Jubin Nautiyal & Asees KaurTum Se Hi – Mohit ChauhanPee Loon – Mohit ChauhanTere Bin – Rahat Fateh Ali Khan
+
+
+
+### 1. Mood-Based Music Recommender
+
+Idea: Ask user their mood + time of day, suggest a song/artist.  
+Concepts Used: match-case for mood, if-else for time, while loop to ask again.
+
+Flow:
+1. while True: loop so user can get multiple recommendations
+2. Ask: mood = input("How are you feeling? happy/sad/chill/motivated: ")
+3. Ask: time = int(input("Enter hour 0-23: "))
+4. Use match mood: to pick base genre
+5. Inside each case, use if time < 12: for morning vs else: night to tweak suggestion
+6. Ask “Want another? y/n” → if n, break the loop
+'''
+while True:
+   mood = input("How are you feeling? happy/sad/angry/chill: ")
+   time = int(input("Enter hour 0-23: "))
+match mood:
+    case "happy":
+                   
+        print("Happy & Upbeat (Party/Dance)")
+        print("1.Badtameez Dil – Benny DayalKala ")
+        print("2.Chashma – Badshah")
+        print("3.Kar Gayi Chull – Badshah & Fazilpuria")
+        print("4.Galla Goodiyan – Yashita Sharma, Manish Tipu & Shankar Mahadevan")
+        print("5.Mauja Hi Mauja – Mika Singh")
+        choice=int(input("enter your choice"))
+        match choice:
+            case 1:
+                print("Badtameez Dil – Benny DayalKala is playing ")
+            case 2:
+                print("Chashma – Badshah,Amar Arshi & Neha Kakkaris playing ")
+            case 3:
+                print("Kar Gayi Chull – Badshah & Fazilpuria is playing")
+	    case 4:
+                print("Galla Goodiyan – Yashita Sharma, Manish Tipu & Shankar Mahadevan is playing")
+            case 5:
+                print("Mauja Hi Mauja – Mika Singh is playing")
+    
+    case "sad":
+           print("Sad & Emotional (Heartbreak/Soulful)")
+           print("1.Agar Tum Saath Ho – Alka Yagnik & Arijit Singh")
+           print("2.Channa Mereya – Arijit Singh")
+           print("3.Tujhe Bhula Diya – Mohit Chauhan & Shekhar Ravjiani")
+           print("4.Kabira – Tochi Raina & Rekha Bhardwaj")
+           print("5.Bekhayali – Sachet Tandon")
+           choice=int(input("enter your choice"))
+           match choice:
+            case 1:
+                print("Agar Tum Saath Ho – Alka Yagnik & Arijit Singh is playing ")
+            case 2:
+                print(" Channa Mereya – Arijit Singh is playing ")
+            case 3:
+                print("Tujhe Bhula Diya – Mohit Chauhan & Shekhar Ravjiani is playing")
+	    case 4:
+                print("Kabira – Tochi Raina & Rekha Bhardwaj is playing")
+            case 5:
+                print("Bekhayali – Sachet Tandon is playing")
+
+    case "chill":
+
+         print("Chill & Relaxed (Vibey/Travel):")
+         print("1.Shaam – Amit Trivedi")
+         print("2.Khaabon Ke Parindey – Mohit Chauhan")
+         print("3.Ilahi – Arijit Singh")
+         print("4.Der Lagi Lekin – Shankar Mahadevan")
+         print("5.Kho Gaye Hum Kahan – Jasleen Royal & Prateek Kuhad")
+         choice=int(input("enter your choice"))
+         match choice:
+            case 1:
+                print("Shaam – Amit Trivedi is playing ")
+            case 2:
+                print("Khaabon Ke Parindey – Mohit Chauhan is playing ")
+            case 3:
+                print("Ilahi – Arijit Singh is playing")
+	    case 4:
+                print("Der Lagi Lekin – Shankar Mahadevan is playing")
+            case 5:
+                print("Kho Gaye Hum Kahan – Jasleen Royal & Prateek Kuhad is playing")
+
+    case "romentic":
+          print("Romantic (Love)")
+          print("1.Kesariya – Arijit Singh")
+          print("2.Raataan Lambiyan – Jubin Nautiyal & Asees Kaur")
+          print("3.Tum Se Hi – Mohit Chauhan")
+          print("4.Pee Loon – Mohit Chauhan")
+          print("5.Tere Bin – Rahat Fateh Ali Khan")
+          match choice:
+            case 1:
+                print(".Kesariya – Arijit Singh is playing ")
+            case 2:
+                print("Raataan Lambiyan – Jubin Nautiyal & Asees Kaur is playing ")
+            case 3:
+                print("Tum Se Hi – Mohit Chauhan is playing")
+	    case 4:
+                print("Pee Loon – Mohit Chauhan is playing")
+            case 5:
+                print("Tere Bin – Rahat Fateh Ali Khan is playing")
+    case "motivational":
+          print("Inspirational & High Energy (Motivation):")
+          print("1.Kar Har Maidaan Fateh – Sukhwinder Singh & Shreya Ghoshal")
+          print("2.Zinda – Siddharth Mahadevan")
+          print("3.Lakshya – Shankar Mahadevan")
+          print("4.Chak De India – Sukhwinder Singh")
+          print("5.Aarambh Hai Prachand – Piyush Mishra")
+          match choice:
+            case 1:
+                print("Kar Har Maidaan Fateh – Sukhwinder Singh & Shreya Ghoshal is playing ")
+            case 2:
+                print("Zinda – Siddharth Mahadevan is playing ")
+            case 3:
+                print("Lakshya – Shankar Mahadevan is playing")
+	    case 4:
+                print("Chak De India – Sukhwinder Singh is playing")
+            case 5:
+                print("Aarambh Hai Prachand – Piyush Mishra is playing")
+        
+
+
+
+
+
+
+
+
+            
+
+

@@ -96,7 +96,7 @@ Output:
 Exiting system... Thank you!
 
 ---'''
-
+unit=None
 while True:
   print("Menu Options:")
   print("1 → Enter Units Consumed")
@@ -108,7 +108,7 @@ while True:
 #* If bill > 2000 → 10% surcharge
 #* Otherwise → 5% surcharge
   choice=int(input("enter the choice"))
-  unit=None
+  
   match choice:
      case 1:
         unit=int(input("enter unit consumed"))
