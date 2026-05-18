@@ -12,21 +12,7 @@ print("2. Market")
 print("3. Highway")
 print("4. Residential")
 print("5. Isolated Area")
-
 area = int(input("Enter choice: "))
-
-hour = int(input("\nEnter Current Hour (0-23): "))
-
-weapon = input("Weapon Detected? (yes/no): ")
-mask = input("Masked Person Detected? (yes/no): ")
-movement = input("Suspicious Movement? (yes/no): ")
-crowd = input("Crowd Gathering? (yes/no): ")
-
-print("\n----------------------------------")
-print("     ANALYZING THREATS...")
-print("----------------------------------")
-
-
 
 match area:
 
@@ -55,6 +41,8 @@ match area:
 
 
 
+hour = int(input("\nEnter Current Hour (0-23): "))
+
 if hour >= 22 or hour <= 4:
     risk += 40
     print("Late Night High Risk")
@@ -67,6 +55,15 @@ else:
     risk += 10
     print("Daytime Low Risk")
 
+
+weapon = input("Weapon Detected? (yes/no): ")
+mask = input("Masked Person Detected? (yes/no): ")
+movement = input("Suspicious Movement? (yes/no): ")
+crowd = input("Crowd Gathering? (yes/no): ")
+
+print("\n----------------------------------")
+print("     ANALYZING THREATS...")
+print("----------------------------------")
 
 
 if weapon == "yes":
@@ -85,14 +82,11 @@ if crowd == "yes":
     risk += 10
     print("Unusual Crowd Gathering")
 
-
-
 print("\n==================================")
 print("      FINAL CRIME REPORT")
 print("==================================")
 
 print("Total Crime Risk Score =", risk)
-
 
 
 if risk <= 30:
@@ -114,23 +108,9 @@ if weapon == "yes" and mask == "yes":
     print("HIGHLY SUSPICIOUS ACTIVITY DETECTED")
 
 
-
-
 threat = (risk / 150) * 100
 
 print("Threat Percentage =", int(threat), "%")
-
-
-
-
-print("\nThreat Meter :")
-
-bars = risk // 10
-
-for i in range(bars):
-    print("#", end="")
-
-print()
 
 
 print("\n==================================")

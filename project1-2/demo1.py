@@ -1,10 +1,9 @@
-# Initialize global variables to track session data
 playlist_count = 0
 recently_played = "None"
 user_name = input("Enter your name to start: ")
 
 while True:
-    print(f"\n--- Welcome, {user_name}! [Songs Played: {playlist_count}] ---")
+    print(f"--- Welcome, {user_name}! [Songs Played: {playlist_count}] ---")
     print(f"Recently Played: {recently_played}")
     print("------------------------------------------------")
     
@@ -28,7 +27,6 @@ while True:
 
     print(f"\n Setting the mood for your {greeting}...")
 
-    # Main Music Logic
     match mood:
         case "happy":
             print("1. Badtameez Dil")

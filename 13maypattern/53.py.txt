@@ -1,0 +1,6 @@
+'''53.py
+ABCDE
+ ABCD
+  ABC
+   AB
+    A

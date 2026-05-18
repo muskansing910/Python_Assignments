@@ -1,4 +1,4 @@
-====================================================
+'''====================================================
         SMART CRIME ALERT MONITORING SYSTEM
 ====================================================
 
@@ -199,4 +199,18 @@ END IF
 
 DISPLAY "===== MONITORING COMPLETED ====="
 
-STOP
+STOP'''
+
+
+
+risk = 0
+print("===== CRIME ALERT MONITORING SYSTEM =====")
+
+area=("Select Area Type-1. School Zone\n2. Market")
+print( "")
+print( "")
+print( "3. Highway")
+print( "4. Residential")
+print( "5. Isolated Area")
+
+
