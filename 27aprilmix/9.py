@@ -49,32 +49,35 @@ Largest = 7
 Unbalanced Number
 '''
 
+n = input("Enter number: ")
 
+sum_diff = 0
+largest = 0
 
+print("Step Differences:", end=" ")
 
+# Traverse adjacent digits
+for i in range(len(n) - 1):
 
-n=int(input("Enter the number = "))
-l=len(str(n))
-sum=0
-lar=""
-while l>1:
-    d1=n//10**(l-1)%10
-    d2=n//10**(l-2)%10
-    if d1>d2:
-        diff = d1-d2         
-    else:
-        diff = d2-d1
-    print(diff,end=" ")
-    sum = sum+diff
-    diff=str(diff)
- #   lar=lar + str(diff)
-    l-=1
-#for i in lar:
-#    print(i)    
-#print("large = ",lar)
+    d1 = int(n[i])
+    d2 = int(n[i + 1])
 
-print("\nsum",sum)
-if sum%l:
-    print("Balanced number")
+    diff = abs(d1 - d2)
+
+    print(diff, end=" ")
+
+    sum_diff = sum_diff + diff
+
+    if diff > largest:
+        largest = diff
+
+print()
+
+print("Sum =", sum_diff)
+print("Largest =", largest)
+
+# Check balanced or unbalanced
+if sum_diff % len(n) == 0:
+    print("Balanced Number")
 else:
-    print("Unbalanced number")
+    print("Unbalanced Number")

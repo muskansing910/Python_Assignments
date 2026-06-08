@@ -1,0 +1,36 @@
+DBMS-----
+File System:
+
+drawbacks of filesystem:
+
+1.security 
+2.dirty read
+3.concurrency
+4.file I/O
+5.Data Access
+6.Searching
+7.Duplication
+-----------------------------
+DBMS---
+Meta Data---> Data about data
+Primary key-by which we can uniquely identify record,tuple ,row
+            1.not null
+            2.unique
+            3.only one 1 table
+
+Unique Key :-1.null->points to memory(null is not similar to blank ,0,space)(only one null)
+             2.it can be primary key if it does not have any null
+             3. does not allow duplicate
+             4.
+
+candidate key:- 1.which can be primary key
+                
+composite key:- composition of two or more column,when combined uniquely identifiy the record in a table
+
+foreign key-- which links one table to another by taking reference of primary key of one table to another
+-----------------------------------------------------------------------------------------------------------
+Normalization- remove duplicates
+              
+
+
+                

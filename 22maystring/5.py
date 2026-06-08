@@ -1,0 +1,43 @@
+'''# 5. Social Media Hashtag Trend Window
+
+A social media company wants to analyze the smallest substring containing all unique characters from a hashtag.
+
+### Input:
+
+```text
+aabcbcdbca
+```
+
+### Output:
+
+```text
+dbca
+```
+
+### Explanation:
+
+`dbca` contains all unique characters: a,b,c,d
+
+---'''
+s=input("enter string")
+result=''
+unique=''
+
+for i in s:
+    if i not in unique:
+       unique+=i
+min_len=len(s)
+for i in range(len(s)):
+    temp=""
+    for j in range(i,len(s)):
+        if s[j] not in temp:
+             temp+=s[j]
+        
+        if len(unique)==len(temp):
+           substring=s[i:j+1]
+           
+           if len(substring)<min_len:
+                 min_len=len(substring)
+                 result=substring
+           break
+print(result)    

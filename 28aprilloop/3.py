@@ -13,16 +13,12 @@ Output:
 Composite Number
 
 '''
-import math
-n=int(input("enter the number"))
-i=2
-x=0
-while i<int(math.sqrt(n)):
-   if n%i==0:
-      x=1
-      break
-   i+=1
-if x==0:
-   print("number is not composite")
-else :
-   print("number is composite")
+n=int(input("n"))
+count=0
+for i in range(1,n+1):
+    if n%i==0:
+       count+=1
+if count>2:
+   print("composite number")
+else:
+   print("not")

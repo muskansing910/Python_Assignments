@@ -1,0 +1,61 @@
+Python Programming Assignment - Group 5 Answer Key
+
+Q1. Which data type is used to store multiple values in Python?
+Ans: B) list
+
+Q2. Which symbol is used to create a list?
+Ans: C) []
+
+Q3. What will be the output? a=[1,2,3]; print(a[1])
+Ans: B) 2
+
+Q4. Lists in Python are:
+Ans: C) Mutable
+
+Q5. Which method is used to add a single element at the end of a list?
+Ans: B) append()
+
+Q6. What will be the output? a=[10;20]; a.append(30); print(a)
+Ans: D) Error (Note: Due to the semicolon ';' inside the bracket, it results in a SyntaxError)
+
+Q7. Which function returns the length of a list?
+Ans: C) len()
+
+Q8. Which of the following is a valid nested list?
+Ans: A) [1, 2, [3, 4]]
+
+Q9. What will be the output? a=[5, 6, 7]; a[1]=10; print(a)
+Ans: B) [5, 10, 7]
+
+Q10. Which method inserts an element at a specific position?
+Ans: C) insert()
+
+Q11. What will happen? a=[]; a.append(5)
+Ans: C) 5 is added to list
+
+Q12. What will be the output? a=[1, 2, 3]; print(type(a))
+Ans: C) list
+
+Q13. Which statement is TRUE about lists?
+Ans: C) Lists can store multiple data types
+
+Q14. What will be the output? a=[1, 2]; a.extend([3, 4]); print(a)
+Ans: C) [1, 2, 3, 4]
+
+Q15. Which method adds multiple elements into a list?
+Ans: B) extend()
+
+Q16. What will be the output? a=[10, 20, 30]; print(a[-1])
+Ans: C) 30
+
+Q17. Which keyword is used to check membership in a list?
+Ans: B) in
+
+Q18. What will be the output? a=[1, 2]; a.insert(1,5); print(a)
+Ans: C) [1, 5, 2]
+
+Q19. What will be the output? a=[1, 2, 3]; for i in range(len(a)): a[i] = a[i] * 2; print(a)
+Ans: A) [2, 4, 6]
+
+Q20. What will be the output? a=[1, 2, 3]; for i in a: print(i)
+Ans: A) 1 2 3 (printed on separate lines)

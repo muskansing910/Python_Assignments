@@ -1,0 +1,69 @@
+Python Quiz: Nested Loops, String Introduction, String Accessing & String Slicing - Answer Key [cite: 129]
+
+Q1. What will be the output? s = "Python"; print(s[0]) [cite: 130, 131, 132]
+Ans: A) P [cite: 133]
+
+Q2. What is the length of the string? s = "Hello"; print(len(s)) [cite: 139, 141, 142]
+Ans: B) 5 [cite: 144]
+
+Q3. What will be the output? for i in range(2): for j in range(2): print("*", end="") [cite: 147, 148, 149, 150]
+Ans: B) **** [cite: 153]
+
+Q4. What will be the output? s = "Programming"; print(s[-1]) [cite: 156, 157, 158]
+Ans: B) g [cite: 160]
+
+Q5. What will be the output? s = "Python"; print(s[1:4]) [cite: 164, 165, 166]
+Ans: B) yth [cite: 168]
+
+Q6. What will be the output? for i in range(3): for j in range(i): print(j, end="") [cite: 171, 172, 173, 177]
+Ans: C) 012 [cite: 176]
+
+Q7. What will be the output? s="abcdef"; print(s[::2]) [cite: 179, 180, 181]
+Ans: A) ace [cite: 182]
+
+Q8. How many times will "Hi" be printed? for i in range(3): for j in range(2): print("Hi") [cite: 186, 192, 193]
+Ans: C) 6 [cite: 191]
+
+Q9. What will be the output? s = "Python"; print(s[::-1]) [cite: 195, 196, 197]
+Ans: A) nohtyP [cite: 198]
+
+Q10. What will be the output? s = "Computer"; print(s[2:-2]) [cite: 203, 204, 205]
+Ans: A) mput [cite: 206]
+
+Q11. What will be the output? for i in range(2): for j in range(3): print(i+j, end="") [cite: 210, 211, 212, 213]
+Ans: A) 0 1 2 1 2 3 (Note: Printed without spaces as 012123 based on the code, matching option A's pattern) [cite: 213, 214]
+
+Q12. What will be the output? s = "Python"; print(s[10:]) [cite: 218, 219, 220]
+Ans: C) (empty string) [cite: 223, 224]
+
+Q13. What will be the output? s="abcdef"; print(s[-4:-1]) [cite: 226, 227, 228]
+Ans: B) cde [cite: 230]
+
+Q14. What will be the output? s = "DataScience"; print(s[4:]) [cite: 233, 234, 235]
+Ans: B) Science [cite: 237]
+
+Q15. What will be the output? count = 0; for i in range(4): for j in range(4): count+= 1; print(count) [cite: 240, 241, 242, 243, 244, 245]
+Ans: C) 16 [cite: 248]
+
+Q16. What will be the output? s = "PYTHON"; print(s[-1:-5:-1]) [cite: 251, 252, 253]
+Ans: A) NOHT (Note: Matches option A and C in the text) [cite: 254, 256]
+
+Q17. What will be the output? for i in range(1,4): for j in range(1,4): print("*", end=""); print() [cite: 258, 259, 261, 262, 263]
+Ans: A) (Generates a 3x3 grid of asterisks)
+***
+***
+***
+
+Q18. What will be the output? s="abcdefghij"; print(s[8:2:-2]) [cite: 267, 268, 269]
+Ans: A) igec [cite: 270]
+
+Q19. What will be the output? s = "Python"; for i in range(len(s)): print(s[:i+1], end="|") [cite: 274, 275, 276, 277, 279]
+Ans: B) P|Py|Pyt|Pyth|Pytho|Python| (Note: Reconstructed from string slicing logic, matching option B's pattern) [cite: 282]
+
+Q20. What is the output? s = "ABCDE"; for i in range(len(s)): for j in range(i, len(s)): print(s[j], end=""); print() [cite: 286, 287, 289, 290]
+Ans: A) [cite: 288]
+ABCDE [cite: 291]
+BCDE [cite: 292]
+CDE [cite: 293]
+DE [cite: 294]
+E [cite: 295]

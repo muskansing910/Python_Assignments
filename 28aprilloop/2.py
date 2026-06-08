@@ -14,22 +14,23 @@ Output:
 Next Prime = 17
 
 '''
-n = int(input("Enter the value: "))
+n = int(input("Enter n: "))
 
 num = n + 1
 
 while True:
-    i = 2
-    is_prime = 1   # assume prime
 
-    while i <= num // 2:
+    i = 2
+
+    while i < num:
+
         if num % i == 0:
-            is_prime = 0
             break
+
         i += 1
 
-    if is_prime == 1:
-        print("Next Prime =", num)
+    else:
+        print("Next Prime Number =", num)
         break
 
     num += 1

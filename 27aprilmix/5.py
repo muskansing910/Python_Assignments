@@ -29,7 +29,7 @@ while n>0:
     n=n//10
 print(sum)
 
-if m/sum==2:
+if m%sum==0:
    print("harshed number")
 else:
    print(" not harshed") 

@@ -16,36 +16,25 @@ Input:
 Output:
 Automorphic Number
 
-#square % (10^digits) == number
-
-n=int(input("enter the number"))
-
-square=n**2
-count=0
-while n>0:
-   rem=n%10
-   count+=1
-   n=n//10
-
-last_digit= square%(10**count)==n:
-   print("automorphic")'''
+'''
 
 # Automorphic Number Checker
 
-num = int(input("Enter the number: "))
-
-
-square = num**2
-temp = num
-count = 0
-while temp > 0:
-    count += 1
-    temp = temp // 10
-
-
-last_digits = square % (10**count)
-
-if last_digits == num:
-    print(f"{num} is an Automorphic Number ({num}² = {square})")
+n=int(input("enter the number"))
+sqr=n**2
+temp_n=n
+temp_square=sqr
+flag=True
+while temp_n>0:
+    digit_n=temp_n%10
+    digit_square=temp_square%10
+   
+    if digit_n !=digit_square:
+      flag=False
+      break
+    temp_n=temp_n//10
+    temp_square=temp_square//10
+if flag==True:
+    print("automorphic")
 else:
-    print(f"{num} is not an Automorphic Number ({num}² = {square})")
+    print("not ")

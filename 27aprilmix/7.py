@@ -15,25 +15,15 @@ Input:
 Output:
 Duck Number
 '''
-
-n=int(input("enter the numberr"))
-m=n
-while n>9:
-     rem=n%10
-     n=n//10
-    
-
-
-if n==0:
-   print("given number is not duck number")
+n=input("enter the number")
+count=0
+if n[0]=="0":
+   print("not")
 else:
-        
-      while m>0:
-           rem=m%10
-           if rem==0:
-              print("duck number")
-              pass
-           m=m//10
-
-
-    
+  for i in range(len(n)):
+       if n[i]=="0":
+          count+=1
+  if count>=1:
+     print("duck")
+  else:
+     print("not")

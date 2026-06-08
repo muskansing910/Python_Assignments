@@ -1,0 +1,198 @@
+
+====================================================
+PYTHON STRINGS MCQ QUIZ - ANSWERS WITH EXPLANATION
+====================================================
+
+
+1. What is the primary purpose of string interning in Python?
+
+A) To automatically encrypt sensitive string variables in memory.
+B) To optimize memory usage and speed up comparisons by reusing a single object for identical string literals.
+C) To bypass Python's immutability rules and modify strings in place.
+D) To force strings to allocate memory on the stack instead of the heap.
+
+Answer: B
+----------------------------------------------------
+
+2. Which of the following code blocks will output True due to Python's implicit string interning?
+
+A)
+
+a = "hello world!"
+b = "hello world!"
+print(a is b)
+
+B)
+
+a = "python_3"
+b = "python_3"
+print(a is b)
+
+C)
+
+a = "".join(["a", "b"])
+b = "".join(["a", "b"])
+print(a is b)
+
+D) All of the above
+
+Answer: B
+
+
+----------------------------------------------------
+
+
+3. If you need to force Python to intern a dynamically generated string at runtime, which function should you use?
+
+Answer: B) sys.intern()
+
+----------------------------------------------------
+
+4. Why does string interning require strings to be immutable?
+
+Answer: B) Because if a shared interned string were mutated, it would unexpectedly change the value of that string for all other variables referencing it.
+
+----------------------------------------------------
+
+5. Consider the following code:
+
+import sys
+s1 = sys.intern("dynamic_string" + "123")
+s2 = "dynamic_string123"
+print(s1 is s2)
+
+Answer: A) True
+
+----------------------------------------------------
+
+6. Which statement is TRUE regarding the comparison of two long, identical interned strings?
+
+Answer: B) Python can compare their memory addresses using pointer equality, taking O(1) time.
+
+====================================================
+SECTION 2 : STRING DELETION & MUTABILITY
+====================================================
+
+7. What happens if you try to run the following code?
+
+language = "Python"
+del language[0]
+
+Answer: B) TypeError: 'str' object doesn't support item deletion
+----------------------------------------------------
+
+8. How can you effectively delete the variable reference itself so that using it again causes a NameError?
+
+Answer: C) del text
+
+----------------------------------------------------
+
+9. What is the idiomatic way to "delete" all occurrences of a specific character from a Python string?
+
+Answer: B) s.replace('a', '')
+
+----------------------------------------------------
+
+10. Consider the code below:
+
+msg = "B-a-n-a-n-a"
+clean_msg = "".join(msg.split("-"))
+
+Answer: B) Banana; the original msg remains completely unchanged in memory.
+
+====================================================
+SECTION 3 : STRING METHODS
+====================================================
+
+11. You want to delete trailing characters from a string only if they match a specific suffix.
+
+Answer: B) s.removesuffix("suffix")
+
+Explanation:
+removesuffix() removes an exact suffix.
+
+----------------------------------------------------
+
+12. What does the following expression evaluate to?
+
+" hello ".strip()
+
+Answer: C) "hello"
+
+----------------------------------------------------
+
+13. What is the output of the following slice-based string manipulation?
+
+word = "Indore"
+print(word[1:5:2])
+
+Answer: B) nr
+
+
+----------------------------------------------------
+
+14. What does the find() method return if the substring is NOT found?
+
+Answer: C) -1
+
+
+----------------------------------------------------
+
+15. What is the output of this code snippet?
+
+data = "apple,banana,cherry,dates"
+print(data.split(",", 2))
+
+Answer: A) ['apple', 'banana', 'cherry,dates']
+
+----------------------------------------------------
+
+16. Which method will return True for the string "12³"?
+
+Answer: C) Both A and B
+
+
+
+----------------------------------------------------
+
+17. How does the partition() method behave differently from split()?
+
+Answer: B) It always returns a 3-tuple containing:
+(part before separator, separator, part after separator)
+
+Example:
+
+
+
+----------------------------------------------------
+
+18. What is the output of the following code?
+
+text = "python programming"
+print(text.title())
+
+Answer: C) Python Programming
+
+
+
+====================================================
+SECTION 4 : ADVANCED STRING METHODS
+====================================================
+
+19. Consider the following code using zfill():
+
+num = "-42"
+print(num.zfill(5))
+
+Answer: B) -0042
+
+
+----------------------------------------------------
+
+20. What will be the output of the expression below?
+
+"abc".center(7, "*")
+
+Answer: B) **abc**
+
+

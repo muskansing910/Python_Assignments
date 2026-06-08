@@ -1,0 +1,144 @@
+====================================================
+TUPLE & NAMEDTUPLE MCQ QUIZ
+ANSWERS WITH EXPLANATIONS
+====================================================
+
+1. Which of the following creates an empty tuple?
+
+Answer: B) ()
+
+----------------------------------------------------
+
+2. What is the type of (5)?
+
+Answer: B) int
+
+Explanation:
+(5) is just an integer enclosed in parentheses.
+
+----------------------------------------------------
+
+3. What is the type of (5,)?
+
+Answer: A) tuple
+
+Explanation:
+The comma makes it a tuple.
+
+----------------------------------------------------
+
+4. Which operator is used for tuple concatenation?
+
+Answer: A) +
+
+Explanation:
+The + operator joins tuples.
+
+----------------------------------------------------
+
+5. What is the output?
+
+t=(1,2,3)
+print(t*2)
+
+Answer: A) (1,2,3,1,2,3)
+
+----------------------------------------------------
+
+6. Can tuple elements be modified?
+
+Answer: B) No
+
+----------------------------------------------------
+
+7. What is tuple packing?
+
+Answer: A) Storing multiple values into a tuple
+----------------------------------------------------
+
+8. What is tuple unpacking?
+
+Answer: A) Assigning tuple values to variables
+
+----------------------------------------------------
+
+9. What is the output?
+
+a,b=(10,20)
+print(a)
+
+Answer: A) 10
+
+----------------------------------------------------
+
+10. What happens here?
+
+t=([1,2],[3,4])
+t[0].append(10)
+
+Answer: A) ([1,2,10],[3,4])
+
+====================================================
+NAMEDTUPLE SECTION
+====================================================
+
+11. Student=namedtuple("Student",["name","age"])
+    s=Student("Ram",20)
+    s.name ?
+
+Answer: A) Ram
+
+----------------------------------------------------
+
+12. p.x=50 in namedtuple
+
+Answer: B) AttributeError
+
+----------------------------------------------------
+
+13. User=namedtuple("Account",["id"])
+    User.__name__ ?
+
+Answer: B) Account
+
+----------------------------------------------------
+
+14. Student._fields returns?
+
+Answer: B) tuple
+
+----------------------------------------------------
+
+15. Does _replace() change the original object?
+
+Answer: B) No, creates new object
+
+----------------------------------------------------
+
+16. Is namedtuple object indexing possible?
+
+Answer: A) Yes
+
+----------------------------------------------------
+
+17. type(namedtuple object)?
+
+Answer: A) generated class
+
+----------------------------------------------------
+
+18. Can namedtuple be unpacked?
+
+Answer: A) Yes
+
+----------------------------------------------------
+
+19. Namedtuple is:
+
+Answer: B) immutable
+
+----------------------------------------------------
+
+20. Namedtuple inherits behavior of:
+
+Answer: A) tuple
