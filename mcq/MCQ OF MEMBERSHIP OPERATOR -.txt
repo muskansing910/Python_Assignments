@@ -41,7 +41,7 @@ A) True
  15. What is the output of this code? list1 = [1, 2] list2 = [1, 2] print(list1 is list2) A) True B) False C) None D) [1, 2]
 True
 
- 16. What is the output of the following code? Python a = [1, 2, 3] b = a c = a[:] print(a is b, a is c) A) True True B) True False C) False True D) False False 
+16. What is the output of the following code? Python a = [1, 2, 3] b = a c = a[:] print(a is b, a is c) A) True True B) True False C) False True D) False False 
 B) True False
 
 17. Consider this code snippet. What will be the output? Python x = "hello!" y = "hello!" print(x is y) A) True B) False C) None D) TypeError 

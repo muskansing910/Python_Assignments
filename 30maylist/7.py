@@ -44,8 +44,6 @@ for i in range(n):
     l.append(x)
 print(l)
 
-
-
 s=l+l
 r=int(input("enter the rotate"))
 res=[]
